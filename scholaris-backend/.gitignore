@@ -1,0 +1,29 @@
+# Python transients
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.toast
+.lucid
+.env
+
+# Local Environment Samples
+.env.template
+
+# Local Data (CRITICAL: Shields your private research vault)
+db.json
+
+# Presentation Artifacts
+SynapseAI_Presentation_QA.pdf
+hackverse_qa.md
+generate_presentation_pdf.py
+
+# OS Specific
+.DS_Store
+Thumbs.db

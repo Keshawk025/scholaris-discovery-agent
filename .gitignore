@@ -1,0 +1,29 @@
+# System Files
+.DS_Store
+Thumbs.db
+.agents/
+.codex/
+
+# Environment Variables
+.env
+.env.local
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Frontend
+scholaris-frontend/node_modules/
+scholaris-frontend/.next/
+scholaris-frontend/out/
+scholaris-frontend/tsconfig.tsbuildinfo
+
+# Backend
+scholaris-backend/venv/
+scholaris-backend/env/
+scholaris-backend/__pycache__/
+scholaris-backend/db.json

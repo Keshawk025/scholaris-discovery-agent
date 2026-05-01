@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+langchain-groq
+httpx
+aiofiles
+python-dotenv
+pydantic
+pymongo[srv]
+certifi
+dnspython
+openai
